@@ -1,0 +1,413 @@
+{
+  "app": {
+    "name": "Миний Цэцэрлэг",
+    "language": "mn",
+    "created": "2025-11-03",
+    "description": "Цэцэрлэгийн багш, эцэг эх, хүүхдүүдийн мэдээлэл, үнэлгээ, портфолио хадгалах JSON өгөгдөл."
+  },
+  "groups": [
+    {
+      "id": "b1",
+      "name": "Бэлтгэл 1",
+      "teacher_id": "t_urjinh"
+    },
+    {
+      "id": "b2",
+      "name": "Бэлтгэл 2",
+      "teacher_id": "t_delgermaa"
+    },
+    {
+      "id": "a1",
+      "name": "Ахлах 1",
+      "teacher_id": "t_lkhagvadolgor"
+    },
+    {
+      "id": "a2",
+      "name": "Ахлах 2",
+      "teacher_id": "t_munkhsaikhan"
+    },
+    {
+      "id": "d1",
+      "name": "Дунд 1",
+      "teacher_id": "t_baldir"
+    },
+    {
+      "id": "d2",
+      "name": "Дунд 2",
+      "teacher_id": "t_dulmaa"
+    },
+    {
+      "id": "g1",
+      "name": "Бага 1",
+      "teacher_id": "t_suvderdene"
+    },
+    {
+      "id": "g2",
+      "name": "Бага 2",
+      "teacher_id": "t_otgondulam"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "t_urjinh",
+      "name": "Ж.Үржинханд",
+      "phone": "+976-88000001",
+      "position": "Багш",
+      "bio": "Бэлтгэл 1 бүлгийн багш"
+    },
+    {
+      "id": "t_delgermaa",
+      "name": "Г.Дэлгэрмаа",
+      "phone": "+976-88000002",
+      "position": "Багш",
+      "bio": "Бэлтгэл 2 бүлгийн багш"
+    },
+    {
+      "id": "t_lkhagvadolgor",
+      "name": "М.Лхагвадолгор",
+      "phone": "+976-88000003",
+      "position": "Ахлах багш",
+      "bio": "Ахлах 1 бүлгийн ахлах багш"
+    },
+    {
+      "id": "t_munkhsaikhan",
+      "name": "Ч.Мөнхсайхан",
+      "phone": "+976-88000004",
+      "position": "Багш",
+      "bio": "Ахлах 2 бүлгийн багш"
+    },
+    {
+      "id": "t_baldir",
+      "name": "Х.Бальдир",
+      "phone": "+976-88000005",
+      "position": "Багш",
+      "bio": "Дунд 1 бүлгийн багш"
+    },
+    {
+      "id": "t_dulmaa",
+      "name": "Ч.Дулмаа",
+      "phone": "+976-88000006",
+      "position": "Багш",
+      "bio": "Дунд 2 бүлгийн багш"
+    },
+    {
+      "id": "t_suvderdene",
+      "name": "Б.Сувдэрдэнэ",
+      "phone": "+976-88000007",
+      "position": "Багш",
+      "bio": "Бага 1 бүлгийн багш"
+    },
+    {
+      "id": "t_otgondulam",
+      "name": "Ц.Отгондулам",
+      "phone": "+976-88000008",
+      "position": "Багш",
+      "bio": "Бага 2 бүлгийн багш"
+    }
+  ],
+  "children": [
+    {
+      "id": "c_ungal",
+      "name": "Унгал",
+      "dob": "2021-03-15",
+      "group_id": "b1",
+      "parents": [
+        {
+          "name": "Э.Өлзий",
+          "phone": "+976-99110001"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "notes": "",
+      "portfolio": [
+        {
+          "type": "image",
+          "file": "ungal_paint_20251020.jpg",
+          "date": "2025-10-20",
+          "note": "Цэцгийн зураг"
+        },
+        {
+          "type": "video",
+          "file": "ungal_song_20251025.mp4",
+          "date": "2025-10-25",
+          "note": "Хөгжимтэй хэрэгцээ"
+        }
+      ],
+      "assessments": [
+        {
+          "date": "2025-10-20",
+          "domain": "хэл яриа",
+          "score": 3,
+          "comment": "Үгсийн санд ахицтай.",
+          "teacher_id": "t_urjinh"
+        }
+      ]
+    },
+    {
+      "id": "c_yanzga",
+      "name": "Янзага",
+      "dob": "2021-06-02",
+      "group_id": "b2",
+      "parents": [
+        {
+          "name": "Б.Очир",
+          "phone": "+976-99110002"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [],
+      "assessments": [
+        {
+          "date": "2025-10-22",
+          "domain": "математик",
+          "score": 2,
+          "comment": "Тоог таних эхэлж байна.",
+          "teacher_id": "t_delgermaa"
+        }
+      ]
+    },
+    {
+      "id": "c_shuuvuukhai",
+      "name": "Шуувуухай",
+      "dob": "2020-11-12",
+      "group_id": "a1",
+      "parents": [
+        {
+          "name": "С.Энх",
+          "phone": "+976-99110003"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [
+        {
+          "type": "image",
+          "file": "shuuvuukhai_art_20250910.jpg",
+          "date": "2025-09-10",
+          "note": "Бөмбөлөг зураг"
+        }
+      ],
+      "assessments": [
+        {
+          "date": "2025-09-10",
+          "domain": "зураг урлал",
+          "score": 4,
+          "comment": "Өөрийгөө илэрхийлэх чадвар сайтай.",
+          "teacher_id": "t_lkhagvadolgor"
+        }
+      ]
+    },
+    {
+      "id": "c_bombulee",
+      "name": "Бөмбүүлээ",
+      "dob": "2020-08-03",
+      "group_id": "a2",
+      "parents": [
+        {
+          "name": "Б.Жаргал",
+          "phone": "+976-99110004"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [],
+      "assessments": [
+        {
+          "date": "2025-10-05",
+          "domain": "хөдөлгөөн эрүүл мэнд",
+          "score": 3,
+          "comment": "Физик хөдөлгөөн дунд зэрэг.",
+          "teacher_id": "t_munkhsaikhan"
+        }
+      ]
+    },
+    {
+      "id": "c_byalzuukhai",
+      "name": "Бялзуухай",
+      "dob": "2020-04-18",
+      "group_id": "d1",
+      "parents": [
+        {
+          "name": "Г.Наран",
+          "phone": "+976-99110005"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [
+        {
+          "type": "image",
+          "file": "byalzuukhai_nature_20251002.jpg",
+          "date": "2025-10-02",
+          "note": "Байгальтай танилцах зураг"
+        }
+      ],
+      "assessments": [
+        {
+          "date": "2025-10-02",
+          "domain": "байгаль нийгэм орчин",
+          "score": 3,
+          "comment": "Сонирхолтой, асуулт их тавьдаг.",
+          "teacher_id": "t_baldir"
+        }
+      ]
+    },
+    {
+      "id": "c_bujin",
+      "name": "Бүжин",
+      "dob": "2020-12-28",
+      "group_id": "d2",
+      "parents": [
+        {
+          "name": "Л.Саран",
+          "phone": "+976-99110006"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээтэй",
+      "needs_detail": "Анхаарал төвлөрөлт сул, туслалцаа шаардлагатай",
+      "portfolio": [],
+      "assessments": [
+        {
+          "date": "2025-10-28",
+          "domain": "нийгэм сэтгэл хөдлөл",
+          "score": 2,
+          "comment": "Найзтай харилцахад дэмжлэг хэрэгтэй.",
+          "teacher_id": "t_dulmaa"
+        }
+      ]
+    },
+    {
+      "id": "c_narkhan",
+      "name": "Нархан",
+      "dob": "2021-01-09",
+      "group_id": "g1",
+      "parents": [
+        {
+          "name": "О.Цолмон",
+          "phone": "+976-99110007"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [
+        {
+          "type": "image",
+          "file": "narkhan_paint_20251028.jpg",
+          "date": "2025-10-28",
+          "note": "Өнгөний туршилт"
+        }
+      ],
+      "assessments": [
+        {
+          "date": "2025-10-28",
+          "domain": "хэл яриа",
+          "score": 3,
+          "comment": "Тайлбарлах чадвар сайтай.",
+          "teacher_id": "t_suvderdene"
+        }
+      ]
+    },
+    {
+      "id": "c_moogkhon",
+      "name": "Мөөгхөн",
+      "dob": "2021-02-20",
+      "group_id": "g2",
+      "parents": [
+        {
+          "name": "Э.Бат",
+          "phone": "+976-99110008"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [],
+      "assessments": [
+        {
+          "date": "2025-10-30",
+          "domain": "хөгжим",
+          "score": 4,
+          "comment": "Дуучлах дуртай.",
+          "teacher_id": "t_otgondulam"
+        }
+      ]
+    },
+    {
+      "id": "c_batsukh",
+      "name": "Батсүх",
+      "dob": "2021-07-21",
+      "group_id": "b1",
+      "parents": [
+        {
+          "name": "Д.Бат",
+          "phone": "+976-99110009"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [],
+      "assessments": [
+        {
+          "date": "2025-09-15",
+          "domain": "математик",
+          "score": 2,
+          "comment": "Тоог таних тусламж шаардлагатай.",
+          "teacher_id": "t_urjinh"
+        }
+      ]
+    },
+    {
+      "id": "c_enkhtuya",
+      "name": "Энхтуяа",
+      "dob": "2020-05-11",
+      "group_id": "a1",
+      "parents": [
+        {
+          "name": "Х.Энх",
+          "phone": "+976-99110010"
+        }
+      ],
+      "needs": "Ялгаатай хэрэгцээгүй",
+      "portfolio": [],
+      "assessments": [
+        {
+          "date": "2025-08-20",
+          "domain": "зураг урлал",
+          "score": 3,
+          "comment": "Бүтээлч хандлагатай.",
+          "teacher_id": "t_lkhagvadolgor"
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "id": "q1",
+      "from": "parent",
+      "child_id": "c_bujin",
+      "name": "Л.Саран",
+      "question": "Манай хүүхэд анхаарал төвлөрөлт сул гэж оношлогдсон. Бүлэгт ямар тусламж үзүүлж болох вэ?",
+      "answer": "Багшид тусгай ажиглалт хийж, анхаарлыг нэмэгдүүлэх богино дасгал оруулахыг санал болгоно. Эцэг эхтэй хамт гэрийн даалгавар төлөвлөнө.",
+      "teacher_id": "t_dulmaa",
+      "date": "2025-10-29"
+    }
+  ],
+  "assessment_domains": [
+    "нийгэм сэтгэл хөдлөл",
+    "хөдөлгөөн эрүүл мэнд",
+    "хэл яриа",
+    "байгаль нийгэм орчин",
+    "математик",
+    "зураг урлал",
+    "хөгжим"
+  ],
+  "settings": {
+    "language": "mn",
+    "notifications": true,
+    "data_export_formats": [
+      "json",
+      "csv",
+      "pdf",
+      "zip"
+    ],
+    "privacy": "children_medical_private",
+    "assessment_scale": "0-4"
+  },
+  "admin": {
+    "last_export": "2025-11-03",
+    "users_count": 18
+  }
+}
